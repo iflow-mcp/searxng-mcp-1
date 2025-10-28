@@ -1,5 +1,5 @@
 {
-  "name": "searxngmcp",
+  "name": "@iflow-mcp/searxng-mcp",
   "version": "0.2.0",
   "description": "MCP server for performing internet searches using SearXNG with basic authentication",
   "type": "module",
